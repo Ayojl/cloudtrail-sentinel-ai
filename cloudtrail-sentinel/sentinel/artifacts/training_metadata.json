@@ -1,0 +1,56 @@
+{
+  "feature_columns": [
+    "event_count",
+    "unique_event_names",
+    "events_per_minute",
+    "off_hours_ratio",
+    "external_ip_ratio",
+    "no_mfa_ratio",
+    "error_rate",
+    "failed_login_count",
+    "iam_recon_count",
+    "iam_write_count",
+    "admin_or_wildcard_count",
+    "cross_identity_write_count",
+    "external_trust_count",
+    "logging_tamper_count",
+    "passrole_chain_count",
+    "volume_vs_identity_baseline"
+  ],
+  "rf_feature_importances": {
+    "no_mfa_ratio": 0.29744,
+    "external_ip_ratio": 0.29342,
+    "off_hours_ratio": 0.15825,
+    "iam_write_count": 0.07682,
+    "events_per_minute": 0.03469,
+    "error_rate": 0.02773,
+    "iam_recon_count": 0.02419,
+    "volume_vs_identity_baseline": 0.01905,
+    "event_count": 0.01556,
+    "cross_identity_write_count": 0.01506,
+    "unique_event_names": 0.0143,
+    "admin_or_wildcard_count": 0.00965,
+    "failed_login_count": 0.00626,
+    "external_trust_count": 0.00421,
+    "logging_tamper_count": 0.00338,
+    "passrole_chain_count": 0.0
+  },
+  "cv_metrics": {
+    "train_windows": 223,
+    "train_anomalous_windows": 12,
+    "oof_precision": 1.0,
+    "oof_recall": 1.0,
+    "oof_f1": 1.0,
+    "oof_roc_auc": 1.0
+  },
+  "identity_baselines": {
+    "alice.martin": 6.857142857142857,
+    "bob.dupont": 4.7105263157894735,
+    "ci-terraform-deployer": 8.0,
+    "claire.benali": 5.235294117647059,
+    "david.chen": 5.485714285714286,
+    "emma.rossi": 6.083333333333333,
+    "frank.ops": 3.3333333333333335,
+    "sec-auditor-role": 6.0
+  }
+}

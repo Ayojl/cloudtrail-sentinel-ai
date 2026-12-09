@@ -1,0 +1,22 @@
+# =============================================================================
+# PROJET 13 — CloudTrail Sentinel (AI & Cloud Security Stack)
+# Technologies obligatoires : Python, pandas, Pydantic, scikit-learn, FastAPI, Streamlit
+# Aucun compte AWS payant requis (100% hors-ligne sur journaux CloudTrail synthétiques).
+# =============================================================================
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pandas==2.2.3
+numpy==2.2.1
+scikit-learn==1.6.1
+joblib==1.4.2
+streamlit==1.41.1
+plotly==5.24.1
+requests==2.32.3
+httpx==0.28.1
+python-multipart==0.0.20
+pytest==8.3.4
+pytest-cov==6.0.0
+matplotlib==3.10.0
+python-pptx==1.0.2
+reportlab==4.2.5

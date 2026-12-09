@@ -1,0 +1,2978 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T09:41:43Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "87c32add-0375-5ac0-8f39-4764c1045b18",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T09:42:09Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "953fa5f2-5a27-5c4f-ab5d-c90e12e7e94b",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T09:42:33Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/app-readonly-role"
+      },
+      "responseElements": {},
+      "eventID": "7dd34344-c21f-5829-b5b4-6a45622a4196",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T09:43:10Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "38230acd-cfcc-5c80-aff8-1bfced7b07b1",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T09:43:38Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "8b668299-6411-5018-814f-9719d21e69a6",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T09:43:56Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "3b75f70b-75c0-5e81-8631-ed993f9730c1",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:22:07Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "8dc5d90a-0cb7-5121-9364-6430771eaad1",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:22:35Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "8d815e05-4f1c-54ad-af93-a1072a1177a4",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:22:45Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "f9e41633-b8e2-5781-bcab-e8471cefe502",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:23:21Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "838a2221-db91-5a79-8190-752e7de4f963",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:23:53Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "b512f1da-3618-55b0-a2d3-58c3f5ec4f21",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:24:18Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "639807fb-1d9d-5505-a523-300a281d9023",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:44:28Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.31",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "eventID": "88e8f002-5fc2-5b0d-b7d7-bdf04b7eff7e",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "Yes"
+      }
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:45:12Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.19",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "747d3e7d-cf7f-5633-ae71-c60af0f3f1c1",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:45:23Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.19",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "8f6193a0-0b90-598f-95f9-be984a483eb5",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:45:56Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.31",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "80c03af3-6aed-5aef-8b87-7bf45a82db62",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:46:18Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.31",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "57f2c172-960f-5b5e-92f8-91493dc8d2f5",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:46:48Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.19",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "904cb5af-bb9c-5ccf-a81c-3618c5de1097",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:24:44Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.19",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "943526a1-5d67-5056-a364-c946a51dec24",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:24:58Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.19",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "e8a46fd1-8a6d-5743-9740-fb4f58282276",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:25:23Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.31",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "a9bad0f8-b303-5607-99ef-c1db4bdd19e1",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:26:02Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.31",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "476d3877-9a05-5b6d-9d92-f992b4f131ca",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:26:29Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.31",
+      "userAgent": "Boto3/1.35.80 Python/3.12.4 Darwin/23.6.0",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/app-readonly-role"
+      },
+      "responseElements": {},
+      "eventID": "e7ecd5b7-5151-5d9e-a355-0bf49f5252f4",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:03:02Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "eventID": "4cce9cc0-3f1e-5062-b30f-3d5e59b3f1db",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "Yes"
+      }
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:03:39Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "f08c41fa-50a0-5e78-b203-bbcbca3931b4",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:03:54Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/app-readonly-role"
+      },
+      "responseElements": {},
+      "eventID": "9fc81d3f-846b-58d5-a7cb-a79f1e342d37",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:04:21Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/app-readonly-role"
+      },
+      "responseElements": {},
+      "eventID": "f3efef38-498d-52ea-92d9-d3ada9880fa9",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:04:46Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "12cb35df-ec3b-583d-b8ae-4986f761e525",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:05:15Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "53f714dd-8527-559c-95e5-e305eedad1d4",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:02:24Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "eventID": "dad22f30-17ae-556d-a712-bcbc45b8539b",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "Yes"
+      }
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:03:07Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/app-readonly-role"
+      },
+      "responseElements": {},
+      "eventID": "bfbe2637-fa2f-5d1a-b8d9-a609953d23ca",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:03:33Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "4945dd7d-4bff-500b-b60f-ecc554cabbe4",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:03:41Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/app-readonly-role"
+      },
+      "responseElements": {},
+      "eventID": "99329cd8-bd93-5c73-83cd-bc0acc0f2901",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:04:20Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "66e8a683-dab1-593e-a232-7194304e1f67",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:04:49Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/app-readonly-role"
+      },
+      "responseElements": {},
+      "eventID": "08ee90c6-16d4-599c-a17d-ba47719bd279",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:05:06Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "6f027c9c-954a-500e-bf97-81b5d40be4df",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDADAVIDCHEN",
+        "arn": "arn:aws:iam::123456789012:user/david.chen",
+        "accountId": "123456789012",
+        "userName": "david.chen",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T08:05:19Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "cb7935b4-3beb-51e1-86d7-118e79245429",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:39:32Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "eventID": "430cab58-ab83-53ec-838e-b00481639e54",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "Yes"
+      }
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:40:00Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "b2339e1f-0799-51fa-a3d8-dbcc37d1bb9d",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:40:36Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "7796e485-320a-5633-9457-101b4b2af6b8",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:40:59Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "d8a9891f-c52c-5cb2-b763-13d45172c902",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:41:27Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "c9f10695-c3ab-5e07-9148-b732a513d26b",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:41:43Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "ff4154a1-5a30-5769-acca-6af99a5bcc4f",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform ListFunctions20150331."
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:42:14Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "622ad19b-fb92-552d-b6fa-8aeb5193988b",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:42:34Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "be3fbdb8-3a89-5978-84d9-c6e942bd1342",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:43:01Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "7825a42b-8795-5d9d-8222-8d48ebff7100",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform GetCallerIdentity."
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:37:03Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "eventID": "1838d120-d035-5f34-b1d5-9e0b3c9724b5",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "Yes"
+      }
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:37:34Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "1f327207-a9c6-53fa-8718-89567f65a633",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:37:57Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "ea87209c-3b67-5481-9f77-33674dbfa2a9",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:38:27Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "86982138-06b5-5fda-8215-4e18ebdc98e1",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:39:01Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "a2386fb9-255f-5846-b568-5d97f31172a2",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:39:08Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/app-readonly-role"
+      },
+      "responseElements": {},
+      "eventID": "1ba138d5-9403-54c9-972b-f0b3c84f9c06",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:39:50Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "89304b18-74b6-5e0a-8afb-73b01c3af7f8",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform ListRoles."
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:40:08Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "fd7899fa-fdee-566d-84b9-a91c38a4e649",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:33:59Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "7b811b41-4013-5af4-8d50-51f2101d9122",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:34:22Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "5f57d2e3-6456-5729-8dcd-33a93a054e13",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:34:47Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "451df492-9a9b-572a-8837-5aeba93cea1c",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:35:05Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "016c41b6-686c-581b-982b-eba2c94459f0",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:35:28Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "06bb7a5f-4a6a-5303-ba4f-a434c7a6ff12",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T11:27:02Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "eventID": "44673404-29fc-5239-8bbd-080043f7b4ae",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "Yes"
+      }
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T11:27:30Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "5763b189-d016-5279-9963-7393260064d1",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T11:28:10Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions20150331",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "4214a43e-7ee9-5b79-b851-3dfd5d9ac6db",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T11:28:17Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/app-readonly-role"
+      },
+      "responseElements": {},
+      "eventID": "71d7cac1-19bc-5a2a-9393-d952bb6d7da9",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T11:28:54Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.52",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "07c8f123-8106-5ec9-9570-47bdf31c2abe",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAALICEMARTIN",
+        "arn": "arn:aws:iam::123456789012:user/alice.martin",
+        "accountId": "123456789012",
+        "userName": "alice.martin",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:29:10Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.13",
+      "userAgent": "aws-cli/2.22.0 Python/3.12.6 Linux/6.8.0",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "eventID": "cbd58a94-1144-54d5-92e7-028305621d06",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "Yes"
+      }
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAALICEMARTIN",
+        "arn": "arn:aws:iam::123456789012:user/alice.martin",
+        "accountId": "123456789012",
+        "userName": "alice.martin",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:29:50Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetAccountSummary",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.12",
+      "userAgent": "aws-cli/2.22.0 Python/3.12.6 Linux/6.8.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "4b982228-6512-5ff5-9b60-1f639ef6f7b2",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAALICEMARTIN",
+        "arn": "arn:aws:iam::123456789012:user/alice.martin",
+        "accountId": "123456789012",
+        "userName": "alice.martin",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:30:30Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.12",
+      "userAgent": "aws-cli/2.22.0 Python/3.12.6 Linux/6.8.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "dd71ac49-773b-548a-bb7d-7c993335fdfb",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAALICEMARTIN",
+        "arn": "arn:aws:iam::123456789012:user/alice.martin",
+        "accountId": "123456789012",
+        "userName": "alice.martin",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:31:10Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListPolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.12",
+      "userAgent": "aws-cli/2.22.0 Python/3.12.6 Linux/6.8.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "59ec775e-56ad-5357-8c2d-6dd83380c2b5",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAALICEMARTIN",
+        "arn": "arn:aws:iam::123456789012:user/alice.martin",
+        "accountId": "123456789012",
+        "userName": "alice.martin",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:31:50Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreatePolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.13",
+      "userAgent": "aws-cli/2.22.0 Python/3.12.6 Linux/6.8.0",
+      "requestParameters": {
+        "policyName": "ScopedAnalyticsRead",
+        "policyDocument": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Action\": [\"s3:GetObject\", \"s3:ListBucket\"], \"Resource\": \"arn:aws:s3:::enterprise-analytics-logs/*\"}]}"
+      },
+      "responseElements": {},
+      "eventID": "539f73bd-82cb-52d9-b832-f3177d1aec68",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAALICEMARTIN",
+        "arn": "arn:aws:iam::123456789012:user/alice.martin",
+        "accountId": "123456789012",
+        "userName": "alice.martin",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T14:32:30Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.13",
+      "userAgent": "aws-cli/2.22.0 Python/3.12.6 Linux/6.8.0",
+      "requestParameters": {
+        "userName": "claire.benali",
+        "policyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+      },
+      "responseElements": {},
+      "eventID": "753f87c7-9457-5f40-b46b-418b1863653c",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAFRANKOPS",
+        "arn": "arn:aws:iam::123456789012:user/frank.ops",
+        "accountId": "123456789012",
+        "userName": "frank.ops",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T11:15:00Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.60",
+      "userAgent": "aws-cli/2.22.0 Python/3.12.6 Linux/6.8.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "adef9fd2-ed25-572b-a649-7c76fbb203c9",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAFRANKOPS",
+        "arn": "arn:aws:iam::123456789012:user/frank.ops",
+        "accountId": "123456789012",
+        "userName": "frank.ops",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T11:15:30Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.60",
+      "userAgent": "aws-cli/2.22.0 Python/3.12.6 Linux/6.8.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "8c522991-35b7-5857-9717-3706cdd13e1c",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAFRANKOPS",
+        "arn": "arn:aws:iam::123456789012:user/frank.ops",
+        "accountId": "123456789012",
+        "userName": "frank.ops",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T11:16:00Z",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "DescribeTrails",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.55",
+      "userAgent": "aws-cli/2.22.0 Python/3.12.6 Linux/6.8.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "08681959-752d-580a-8052-469ff44328e9",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T10:05:00Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "e86b33e6-0718-57d4-bf2a-680e267bcea8",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T10:05:12Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "roleName": "lambda-worker-role"
+      },
+      "responseElements": {},
+      "eventID": "b6a90565-c828-57db-9549-c6c0919428de",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T10:05:24Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRolePolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "roleName": "lambda-worker-role"
+      },
+      "responseElements": {},
+      "eventID": "ed3ee438-76ac-5655-9e7b-2719fec67f3e",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T10:05:36Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListAttachedRolePolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "roleName": "lambda-worker-role"
+      },
+      "responseElements": {},
+      "eventID": "c09f5f0e-68dc-5347-8f02-084e5397dd76",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T10:05:48Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "policyArn": "arn:aws:iam::123456789012:policy/ScopedAnalyticsRead"
+      },
+      "responseElements": {},
+      "eventID": "9a25ea97-3328-50ae-87eb-1d22639be52c",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T10:06:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "roleName": "lambda-exec-20-10",
+        "assumeRolePolicyDocument": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"Service\": \"lambda.amazonaws.com\"}, \"Action\": \"sts:AssumeRole\"}]}"
+      },
+      "responseElements": {},
+      "eventID": "79c2af05-87f3-5ecf-a4b3-96828fa539bf",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T10:06:12Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "ae955929-cf51-593f-8950-89d997d382a8",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T10:06:24Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "e9b72b6e-b60c-573f-b3cb-609bf16dd1b2",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:05:00Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "3bcf0ec2-8bae-5543-b0b0-b1c805154bfb",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:05:12Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "roleName": "lambda-worker-role"
+      },
+      "responseElements": {},
+      "eventID": "42d642cc-3b0e-57c7-91eb-3d887f14bd17",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:05:24Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRolePolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "roleName": "lambda-worker-role"
+      },
+      "responseElements": {},
+      "eventID": "032a72ac-d5b3-5925-99de-5e7d44fcfe33",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:05:36Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListAttachedRolePolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "roleName": "lambda-worker-role"
+      },
+      "responseElements": {},
+      "eventID": "c4e51961-fdd6-5ae0-b39e-107b6e3aaac5",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:05:48Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "policyArn": "arn:aws:iam::123456789012:policy/ScopedAnalyticsRead"
+      },
+      "responseElements": {},
+      "eventID": "87129f42-fbb6-53ad-b013-4d4f63d79781",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:06:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {
+        "roleName": "lambda-exec-20-15",
+        "assumeRolePolicyDocument": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"Service\": \"lambda.amazonaws.com\"}, \"Action\": \"sts:AssumeRole\"}]}"
+      },
+      "responseElements": {},
+      "eventID": "feabda60-ad5c-57fe-9087-1188ce57a99e",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:06:12Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "6e287841-6eb0-54e6-be53-7b181ef0f6c4",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROACI-TERRA:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/ci-terraform-deployer/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROACI-TERRA",
+            "arn": "arn:aws:iam::123456789012:role/ci-terraform-deployer",
+            "accountId": "123456789012",
+            "userName": "ci-terraform-deployer"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T15:06:24Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "HashiCorp-Terraform/1.9.8 (+https://www.terraform.io) aws-sdk-go-v2/1.32.0",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "50706014-18ab-53ac-8b20-410a1949ad54",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROASEC-AUDI:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/sec-auditor-role/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROASEC-AUDI",
+            "arn": "arn:aws:iam::123456789012:role/sec-auditor-role",
+            "accountId": "123456789012",
+            "userName": "sec-auditor-role"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:30:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetAccountSummary",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.88",
+      "userAgent": "aws-sdk-python/1.35.99 SecurityScanner/2.1",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "494f4e9d-1433-5c83-81d0-3c23ec74a065",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROASEC-AUDI:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/sec-auditor-role/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROASEC-AUDI",
+            "arn": "arn:aws:iam::123456789012:role/sec-auditor-role",
+            "accountId": "123456789012",
+            "userName": "sec-auditor-role"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:30:20Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.88",
+      "userAgent": "aws-sdk-python/1.35.99 SecurityScanner/2.1",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "34aa45ca-30fe-51d6-b3bb-3ff9ea4360b2",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROASEC-AUDI:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/sec-auditor-role/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROASEC-AUDI",
+            "arn": "arn:aws:iam::123456789012:role/sec-auditor-role",
+            "accountId": "123456789012",
+            "userName": "sec-auditor-role"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:30:40Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.88",
+      "userAgent": "aws-sdk-python/1.35.99 SecurityScanner/2.1",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "df2db7a5-ac9d-59a6-bfb5-a7198782876e",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROASEC-AUDI:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/sec-auditor-role/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROASEC-AUDI",
+            "arn": "arn:aws:iam::123456789012:role/sec-auditor-role",
+            "accountId": "123456789012",
+            "userName": "sec-auditor-role"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:31:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListGroups",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.88",
+      "userAgent": "aws-sdk-python/1.35.99 SecurityScanner/2.1",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "8d458d6d-1e04-536f-b141-8c04992c83b0",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROASEC-AUDI:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/sec-auditor-role/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROASEC-AUDI",
+            "arn": "arn:aws:iam::123456789012:role/sec-auditor-role",
+            "accountId": "123456789012",
+            "userName": "sec-auditor-role"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:31:20Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListPolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.88",
+      "userAgent": "aws-sdk-python/1.35.99 SecurityScanner/2.1",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "c3fb2695-dc76-53c7-bf13-6ba7adc8c26b",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROASEC-AUDI:session-01",
+        "arn": "arn:aws:sts::123456789012:assumed-role/sec-auditor-role/session-01",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          },
+          "sessionIssuer": {
+            "type": "Role",
+            "principalId": "AROASEC-AUDI",
+            "arn": "arn:aws:iam::123456789012:role/sec-auditor-role",
+            "accountId": "123456789012",
+            "userName": "sec-auditor-role"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T13:31:40Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GenerateCredentialReport",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.88",
+      "userAgent": "aws-sdk-python/1.35.99 SecurityScanner/2.1",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "41af86fa-e06e-5e51-a4e5-cea8d23a572e",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    }
+  ]
+}

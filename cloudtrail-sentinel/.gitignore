@@ -1,0 +1,22 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local env & runtime state
+.env
+.env.local
+api_session_state.json
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

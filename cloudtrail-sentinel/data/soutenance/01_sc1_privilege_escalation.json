@@ -1,0 +1,218 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T09:10:00Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "748e49c9-ddb8-5069-8dc2-f9d05fe026db",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T09:10:20Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "4bbc94e6-a6d0-5da5-8864-5ce63aba9d20",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "true",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T09:10:40Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.24",
+      "userAgent": "aws-cli/2.21.4 Python/3.11.9 Windows/11",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "756f05ff-d389-5971-88c8-b01e2936da40",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T23:18:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "185.220.101.42",
+      "userAgent": "aws-cli/2.15.0 Python/3.11.4 Kali-Linux",
+      "requestParameters": {
+        "userName": "bob.dupont"
+      },
+      "responseElements": {},
+      "eventID": "9136f8c0-aa3b-5d92-96ce-a8df8644c0ac",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T23:18:25Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListAttachedUserPolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "185.220.101.42",
+      "userAgent": "aws-cli/2.15.0 Python/3.11.4 Kali-Linux",
+      "requestParameters": {
+        "userName": "bob.dupont"
+      },
+      "responseElements": {},
+      "eventID": "9fab3734-6fcf-5cf9-be6b-4f3fd0f97f11",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T23:19:05Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "185.220.101.42",
+      "userAgent": "aws-cli/2.15.0 Python/3.11.4 Kali-Linux",
+      "requestParameters": {
+        "userName": "bob.dupont",
+        "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+      },
+      "responseElements": {},
+      "eventID": "9c6bcd15-3e2c-5961-8f1a-817026cc3fda",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDABOBDUPONT",
+        "arn": "arn:aws:iam::123456789012:user/bob.dupont",
+        "accountId": "123456789012",
+        "userName": "bob.dupont",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T23:19:50Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "PutUserPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "185.220.101.42",
+      "userAgent": "aws-cli/2.15.0 Python/3.11.4 Kali-Linux",
+      "requestParameters": {
+        "userName": "bob.dupont",
+        "policyName": "EmergencyAdminInline",
+        "policyDocument": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Action\": \"*\", \"Resource\": \"*\"}]}"
+      },
+      "responseElements": {},
+      "eventID": "376704c2-f494-5322-9f88-9b9d3641bfbb",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    }
+  ]
+}

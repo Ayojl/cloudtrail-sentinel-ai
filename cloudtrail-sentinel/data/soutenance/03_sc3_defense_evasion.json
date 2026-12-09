@@ -1,0 +1,209 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T03:40:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "45.155.205.93",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      },
+      "eventID": "da7af538-44fb-5520-9a69-5b6d6e5e1313",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "No"
+      },
+      "errorCode": "FailedAuthentication",
+      "errorMessage": "Failed authentication"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T03:40:12Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "45.155.205.93",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      },
+      "eventID": "c3d7d924-507a-5be7-9889-e958da90efc1",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "No"
+      },
+      "errorCode": "FailedAuthentication",
+      "errorMessage": "Failed authentication"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T03:40:24Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "45.155.205.93",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      },
+      "eventID": "f39ebac0-94ed-52d1-924e-eab6c3b422a9",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "No"
+      },
+      "errorCode": "FailedAuthentication",
+      "errorMessage": "Failed authentication"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T03:40:48Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "45.155.205.93",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {},
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "eventID": "eef83629-af47-5d21-a72d-cf485436c0fd",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "additionalEventData": {
+        "MFAUsed": "No"
+      }
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T03:41:25Z",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "StopLogging",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "45.155.205.93",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {
+        "name": "org-management-trail"
+      },
+      "responseElements": {},
+      "eventID": "82b88e7c-f241-58ee-94aa-a0355c376d76",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEMMAROSSI",
+        "arn": "arn:aws:iam::123456789012:user/emma.rossi",
+        "accountId": "123456789012",
+        "userName": "emma.rossi",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T03:42:10Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "UpdateAssumeRolePolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "45.155.205.93",
+      "userAgent": "aws-cli/2.22.1 Python/3.12.2 Linux/6.6.0",
+      "requestParameters": {
+        "roleName": "prod-admin-role",
+        "policyDocument": "{\"Version\": \"2012-10-17\", \"Statement\": [{\"Effect\": \"Allow\", \"Principal\": {\"AWS\": \"arn:aws:iam::999888777666:root\"}, \"Action\": \"sts:AssumeRole\"}]}"
+      },
+      "responseElements": {},
+      "eventID": "380b1f02-462c-55e2-89f5-d49e0f71ed7c",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    }
+  ]
+}

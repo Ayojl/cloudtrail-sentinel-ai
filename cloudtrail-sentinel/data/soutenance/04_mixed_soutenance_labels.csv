@@ -1,0 +1,148 @@
+event_id,event_time,identity_name,is_anomaly,scenario_id,scenario_name,attack_instance_id,attack_start_time
+f701972a-9abd-5df1-94fd-db3ad7f2f685,2026-11-20T02:00:00Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+8cf98275-efb2-506b-a64a-161a08e7d14e,2026-11-20T02:00:14Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+39481e20-af33-5954-96e2-547c86f17095,2026-11-20T02:00:28Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+24ef5a68-8119-5e6f-8cd9-f8cfdacfb432,2026-11-20T02:00:42Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+faa6d052-2063-5de4-aa44-d4f785c1677e,2026-11-20T02:00:56Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+64caba17-cb62-554f-b078-4fed14c0cdc0,2026-11-20T02:01:10Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+f5d67dd5-ed9c-5274-aa4b-4b2f54dcd78e,2026-11-20T02:01:24Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+8694fb55-999d-53e8-b436-3813ffa3e7e8,2026-11-20T02:01:38Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+95ad90a9-990b-5e22-a693-c5bd332f18a9,2026-11-20T02:01:52Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+7cbdc743-63ea-5d1a-84e7-4c103121d45e,2026-11-20T02:02:06Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+4661b5ad-b724-5d58-a5f1-091540b61b14,2026-11-20T02:02:20Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+5d8f9e50-6532-565a-908c-9379ce714d3b,2026-11-20T02:02:34Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+d1a8a697-907c-547a-b240-fc9a73152375,2026-11-20T02:02:48Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+56d632a6-4fec-543f-a81e-ef7ec4fae59c,2026-11-20T02:03:02Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+10be4b1d-bda5-5524-aa93-f4d25f196bd6,2026-11-20T02:03:16Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+cc41129e-1d44-59c7-bab9-c12ffa59cf6f,2026-11-20T02:03:30Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+0d2a3393-c92e-5d1d-843e-5be4a6479b7e,2026-11-20T02:17:00Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+f382ccc7-6bdd-5341-bfbd-fe66fceec6b5,2026-11-20T02:17:30Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+a6e22e7a-e013-5d61-b88c-15c037dd49c8,2026-11-20T02:18:05Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+fd566ba4-eb87-5989-ac95-f515d1764cfb,2026-11-20T02:18:45Z,claire.benali,1,SC2_RECON_PERSISTENCE,Scénario 2 — Reconnaissance IAM & persistance par clés,MIX-SC2,2026-11-20T02:00:00Z
+ab2ee64c-dbc4-534f-b960-9455994f207b,2026-11-20T04:15:00Z,emma.rossi,1,SC3_DEFENSE_EVASION,Scénario 3 — Sabotage CloudTrail & porte dérobée Cross-Account,MIX-SC3,2026-11-20T04:15:00Z
+864565f6-8fa0-52ec-94eb-9924117a3791,2026-11-20T04:15:12Z,emma.rossi,1,SC3_DEFENSE_EVASION,Scénario 3 — Sabotage CloudTrail & porte dérobée Cross-Account,MIX-SC3,2026-11-20T04:15:00Z
+34aef088-2277-5f65-b6af-caa7efabfa9a,2026-11-20T04:15:24Z,emma.rossi,1,SC3_DEFENSE_EVASION,Scénario 3 — Sabotage CloudTrail & porte dérobée Cross-Account,MIX-SC3,2026-11-20T04:15:00Z
+e3ea9e25-e515-5a9c-a2de-4a26856e3222,2026-11-20T04:15:48Z,emma.rossi,1,SC3_DEFENSE_EVASION,Scénario 3 — Sabotage CloudTrail & porte dérobée Cross-Account,MIX-SC3,2026-11-20T04:15:00Z
+b61417a5-2d23-56d0-a4d4-174442464441,2026-11-20T04:16:25Z,emma.rossi,1,SC3_DEFENSE_EVASION,Scénario 3 — Sabotage CloudTrail & porte dérobée Cross-Account,MIX-SC3,2026-11-20T04:15:00Z
+a3cd90e6-1d98-5e9b-be31-3a54d44cef24,2026-11-20T04:17:10Z,emma.rossi,1,SC3_DEFENSE_EVASION,Scénario 3 — Sabotage CloudTrail & porte dérobée Cross-Account,MIX-SC3,2026-11-20T04:15:00Z
+bd836354-95c6-5085-9385-fc90519a60e8,2026-11-20T08:23:04Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+57ff3e9c-61ee-5239-bf43-7fec02b864b6,2026-11-20T08:23:44Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+39dd6d0b-704b-5cac-b0f1-c631c2c98012,2026-11-20T08:23:57Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+9938e071-3b53-5558-bb11-2e37a32c6f36,2026-11-20T08:24:22Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+0cf1e5be-d369-5cb5-b046-53a3b04a6168,2026-11-20T08:25:00Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+db6bf100-60b9-59c2-a078-d09f9686385c,2026-11-20T08:25:20Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+5ef43377-c199-56e6-bb59-76d132eca6bb,2026-11-20T09:05:07Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+e025fe35-c618-56c5-8b2f-d130e85f5565,2026-11-20T09:05:40Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+2bba49b9-3864-5031-b3a8-b50443420a9f,2026-11-20T09:06:05Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+6f1de25e-074e-59c8-93bd-6c4c497f334d,2026-11-20T09:06:32Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+32d96596-05bd-5b3d-b9cf-7a1e09d6db83,2026-11-20T09:06:48Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+189b2898-945f-5bbf-bf75-b2773838dbb0,2026-11-20T09:07:28Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+818faaba-8c0d-59bf-8183-c87ffe425ee0,2026-11-20T09:07:51Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+7dc592a0-7876-5243-ac28-87b711e72479,2026-11-20T09:08:15Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+2e7f4651-9df8-518b-aaf6-6b7e3ecdc31b,2026-11-20T09:40:03Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+23450a0a-d3df-5e0d-84c6-7490335d5980,2026-11-20T09:40:38Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+fdd8bc71-e1d8-541d-80b5-71dcf6ffaff2,2026-11-20T09:41:08Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+120087ba-64a0-5aa1-9940-8f11662d7709,2026-11-20T09:48:17Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+8c53edd0-607e-5f40-a707-5cad436bc252,2026-11-20T09:48:34Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+6a97dac1-4268-54c1-b6f5-3d9e032a8da6,2026-11-20T09:49:12Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+ab24b363-a32b-5ad6-b80d-f71591d12c0a,2026-11-20T09:49:23Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+f5a68fe3-3075-509b-af00-6643b1f7a312,2026-11-20T09:50:00Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+d3019b24-0d5a-5856-94d3-8f525d0c853a,2026-11-20T09:50:16Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+7d7e2a4b-fddf-57cf-b09c-dc7822922148,2026-11-20T09:50:43Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+6de8d194-b592-5c97-8186-8db51bccfe47,2026-11-20T10:05:00Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+7d223a6b-f811-563b-ad6d-b928087ab0e7,2026-11-20T10:05:12Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+abe996d3-d1d0-5d5e-9f6e-bcb706ccc0b6,2026-11-20T10:05:24Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+9120c2f7-deb5-530c-905c-80675b0f6001,2026-11-20T10:05:36Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+fb5a11e8-1980-52d4-a61d-6193219493c8,2026-11-20T10:05:48Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+6ad37240-ef10-5bcb-897d-2b83f29cc1bf,2026-11-20T10:06:00Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+aa970838-de8b-5044-a2d1-da9abf9bfca6,2026-11-20T10:06:12Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+3a8ce9b5-508b-5407-969f-b7fc20dee46d,2026-11-20T10:06:24Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+7f08870d-df19-5788-8074-0099d17e389f,2026-11-20T10:13:25Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+3f4089a1-fac5-5107-94e8-8886f2d9d529,2026-11-20T10:13:57Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+83f8a7be-5462-531d-ba2d-b0a55a70269e,2026-11-20T10:14:31Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+a227db93-64c2-5d0f-b9eb-5c54023f2ac7,2026-11-20T10:14:51Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+5eb48a0b-4eb9-5c48-8e05-26fbba0051f8,2026-11-20T10:15:22Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+0c819bcb-7335-58ca-b8cb-40a1585902b2,2026-11-20T10:15:42Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+ff51710e-524e-5adf-9eb6-8274d4287a7b,2026-11-20T10:44:21Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+addb7a7e-d4d6-589d-88e0-bba384bfca84,2026-11-20T10:44:53Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+eeaa68a5-6a3a-557d-bda8-ff0dd4da111c,2026-11-20T10:45:04Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+f441a446-2009-5de0-afbe-970c8d45a716,2026-11-20T10:45:42Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+83f4dbdc-b5c8-598a-ae00-282561a8ae27,2026-11-20T10:46:07Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+ea7b37a7-56fd-5e08-9805-23b4b14bf0b0,2026-11-20T10:46:17Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+04a9c0d2-c115-5222-bea6-af8ae580e256,2026-11-20T10:46:39Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+6e986c96-9338-50c1-a143-d2bbb12f7f79,2026-11-20T11:15:00Z,frank.ops,0,NORMAL,Activité normale d'entreprise,,
+10ca3e13-e093-5771-8a31-5f000260cb34,2026-11-20T11:15:30Z,frank.ops,0,NORMAL,Activité normale d'entreprise,,
+60ac0609-e472-58a0-a59b-8bac90738f4f,2026-11-20T11:16:00Z,frank.ops,0,NORMAL,Activité normale d'entreprise,,
+2f916138-2ce9-5a23-9eef-e7ec68563531,2026-11-20T11:25:45Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+ffa6e278-f9d5-578c-b6a2-713e1ff82ed8,2026-11-20T11:26:23Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+dee59067-a0c7-59c4-88fc-74f00352d4c8,2026-11-20T11:26:31Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+65db2876-65d1-5065-b7db-c64b97177f7b,2026-11-20T11:27:03Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+f235a2a5-071b-5b4e-861c-698f588e1e4b,2026-11-20T11:27:22Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+689235dd-15f8-588a-97df-b451bbd2ebd2,2026-11-20T11:27:50Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+446baad4-f243-57b9-968f-1a6d9e05a9c1,2026-11-20T11:45:22Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+226caced-1f2f-523d-adc4-eceaf38892e7,2026-11-20T11:45:52Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+fbc7c3ca-54c7-565d-a78a-0ebd4f2dfb1b,2026-11-20T11:46:17Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+a94df514-bb2a-5a2c-b7fd-e8163532f075,2026-11-20T11:46:46Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+6c992bc7-076b-5673-8375-fd5e5d8f84bd,2026-11-20T11:47:05Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+7ed33073-17f1-5ff3-8246-dac8ab0e14c0,2026-11-20T11:47:35Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+b1f144ea-c456-58ab-9fc3-4b86ee9216e4,2026-11-20T13:06:43Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+6a1628fd-3ac3-56d1-a606-47a291125754,2026-11-20T13:07:26Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+0fe1f85e-3aed-553b-a8e2-88ebd0b5dab1,2026-11-20T13:07:42Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+4020617e-293c-53f8-b506-6c0563fdff07,2026-11-20T13:08:09Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+6286ba22-fdf8-55d1-a4cf-ee829ff5fe76,2026-11-20T13:08:40Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+2c1cdf4e-c597-5e68-ab90-e692b02761c6,2026-11-20T13:08:49Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+81236fba-5dc1-5c5e-b355-6c95bff3e7c3,2026-11-20T13:09:14Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+33f8a699-f44a-5819-8f32-ba9f509d2b4b,2026-11-20T13:09:50Z,david.chen,0,NORMAL,Activité normale d'entreprise,,
+99fc94ba-63d6-5f83-b09f-66f05776346f,2026-11-20T13:30:00Z,sec-auditor-role,0,NORMAL,Activité normale d'entreprise,,
+507c0a9d-443e-5355-abba-92ad7db9ee9f,2026-11-20T13:30:20Z,sec-auditor-role,0,NORMAL,Activité normale d'entreprise,,
+60c2a0ca-e7c7-5e69-9541-e826bd790a28,2026-11-20T13:30:40Z,sec-auditor-role,0,NORMAL,Activité normale d'entreprise,,
+9897ed2b-3d78-5f84-b3ac-1e5929654226,2026-11-20T13:31:00Z,sec-auditor-role,0,NORMAL,Activité normale d'entreprise,,
+72626453-9056-5948-82e1-55164e78a8f6,2026-11-20T13:31:20Z,sec-auditor-role,0,NORMAL,Activité normale d'entreprise,,
+61656baa-de79-57f3-9e3b-46e8bcefd124,2026-11-20T13:31:40Z,sec-auditor-role,0,NORMAL,Activité normale d'entreprise,,
+ad143491-324b-5b0c-8fd3-705838d3dcdf,2026-11-20T13:35:22Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+7f6ff3cf-5f15-5353-8c86-305a929556cf,2026-11-20T13:35:44Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+6db4ba87-c513-5178-98ff-62cfc0e243f6,2026-11-20T13:36:12Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+63f92eee-6b6b-5407-b065-ee7d11f03813,2026-11-20T13:36:31Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+504523bf-8eab-5f83-944e-8da35579d73d,2026-11-20T13:36:57Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+98210d6f-9af4-5b51-923f-44fdf9b8d42e,2026-11-20T13:37:27Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+6e7aefb7-bd70-50dd-975b-3ade149bbf77,2026-11-20T13:37:43Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+a584edd0-e96d-5df2-a723-6ba3bcecf066,2026-11-20T13:40:46Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+f2aa2561-41fa-56c0-9f10-5e3405eb9053,2026-11-20T13:41:17Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+da116817-2ddf-5d4f-8373-28f4ede3834b,2026-11-20T13:41:55Z,emma.rossi,0,NORMAL,Activité normale d'entreprise,,
+686e60c0-5b39-5973-aedf-e0249b04450a,2026-11-20T14:13:30Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+7dc86e40-3c18-533c-b1a0-122f0c39b943,2026-11-20T14:13:58Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+4eaaef1a-6f28-5d8f-947f-87dc7fd7560c,2026-11-20T14:14:36Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+85e13332-d03c-5167-8ca2-607781c94367,2026-11-20T14:14:55Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+a30cba09-e959-5c6d-a43f-256a4ff3bf07,2026-11-20T14:15:17Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+078d2efd-b0c1-55f5-a01b-6c2ee61dc425,2026-11-20T15:05:00Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+952ea559-8591-53cd-a990-f227baf25798,2026-11-20T15:05:12Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+d31d23dd-2ee1-5bbe-bdac-1daf35768e74,2026-11-20T15:05:24Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+bab89f1d-891c-5975-98b7-2ea9876c071b,2026-11-20T15:05:36Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+983dcc35-503b-5386-8783-a1d20349f409,2026-11-20T15:05:48Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+d594b0f6-3745-54ed-b0c6-82403fd28944,2026-11-20T15:06:00Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+d5874b68-7a15-53c9-a883-548027251271,2026-11-20T15:06:12Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+6569bea1-05ce-52da-90cb-bda4bf9af213,2026-11-20T15:06:24Z,ci-terraform-deployer,0,NORMAL,Activité normale d'entreprise,,
+a809e1e2-aae3-519a-be1f-c92ee1d372b9,2026-11-20T15:09:13Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+cad9cb8d-593e-52d2-95eb-824855fdeab2,2026-11-20T15:09:57Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+02c82024-f631-5069-86fe-4e40af9c55d4,2026-11-20T15:10:09Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+f3a8ce74-de86-5cfd-a009-042eacd4161b,2026-11-20T15:10:31Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+b37bbb50-3e03-5173-83b6-39b67099c584,2026-11-20T15:10:58Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+f30d1aca-bdca-5c26-8078-85594e800968,2026-11-20T15:11:36Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+0ddb2752-ab45-576e-9b2d-b8281439c412,2026-11-20T15:11:49Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+195d133e-93e0-56e5-a016-09a9bfb667f5,2026-11-20T15:12:18Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+ca6d5338-c03e-57ef-b20c-2e2449f33d26,2026-11-20T15:12:35Z,bob.dupont,0,NORMAL,Activité normale d'entreprise,,
+f5705219-3d39-524a-b8d4-2e1949203ad8,2026-11-20T15:31:32Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+7ae7586e-a71d-581c-a0df-b80d5890656d,2026-11-20T15:32:17Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+45c3e9ec-8e98-5101-a09b-f2f8582e71c7,2026-11-20T15:32:35Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+37c30446-b113-5a2a-97c7-e7f0a2e77a0d,2026-11-20T15:33:03Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+ca5d0807-f032-558c-b33a-a2a8475bb858,2026-11-20T15:33:29Z,claire.benali,0,NORMAL,Activité normale d'entreprise,,
+bc8b01eb-45ca-503d-958f-078149e00146,2026-11-20T16:16:10Z,alice.martin,0,NORMAL,Activité normale d'entreprise,,
+9e628d61-2684-562c-9186-6fa8163c3729,2026-11-20T16:16:50Z,alice.martin,0,NORMAL,Activité normale d'entreprise,,
+a3f4d891-d5b6-5edb-ae49-8335e9c2e0a9,2026-11-20T16:17:30Z,alice.martin,0,NORMAL,Activité normale d'entreprise,,
+5d993475-6c4b-50b0-85b0-e3c1159e718e,2026-11-20T16:18:10Z,alice.martin,0,NORMAL,Activité normale d'entreprise,,
+cc9357b7-f484-5e9b-8a0e-e1f504b3c300,2026-11-20T16:18:50Z,alice.martin,0,NORMAL,Activité normale d'entreprise,,
+473eb079-cd9d-572a-80cb-a703c1f1eb81,2026-11-20T16:19:30Z,alice.martin,0,NORMAL,Activité normale d'entreprise,,
+7bdf273a-4f46-5034-ad9e-6e2e2e682534,2026-11-20T21:15:00Z,bob.dupont,1,SC1_PRIVILEGE_ESCALATION,Scénario 1 — Escalade de privilèges IAM,MIX-SC1,2026-11-20T21:15:00Z
+a09affc1-0da2-5a1f-b5af-35fabeb8b96b,2026-11-20T21:15:25Z,bob.dupont,1,SC1_PRIVILEGE_ESCALATION,Scénario 1 — Escalade de privilèges IAM,MIX-SC1,2026-11-20T21:15:00Z
+a77748c8-3215-5bf1-a574-5fc8ee914fc9,2026-11-20T21:16:05Z,bob.dupont,1,SC1_PRIVILEGE_ESCALATION,Scénario 1 — Escalade de privilèges IAM,MIX-SC1,2026-11-20T21:15:00Z
+26870bc7-b863-54dc-b7c2-13fe1e6e7427,2026-11-20T21:16:50Z,bob.dupont,1,SC1_PRIVILEGE_ESCALATION,Scénario 1 — Escalade de privilèges IAM,MIX-SC1,2026-11-20T21:15:00Z

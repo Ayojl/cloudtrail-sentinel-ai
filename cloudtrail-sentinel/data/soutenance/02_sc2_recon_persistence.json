@@ -1,0 +1,618 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:05:00Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "2b9ad881-11f4-5a70-8326-e6e226d78e65",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:05:14Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {
+        "userName": "alice.martin"
+      },
+      "responseElements": {},
+      "eventID": "65b7dbf3-c321-5d09-80b0-a58fc4f83c21",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:05:28Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "a0e32154-cdf3-544d-93f0-eb77f1a46a46",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:05:42Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListGroups",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "a9bf888b-c89d-5bc5-9d35-8b785e98ec3c",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:05:56Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListPolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "06a36b1b-3e3d-5717-8555-34dce2ecc3ac",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:06:10Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetAccountAuthorizationDetails",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "fb01ce58-01ac-5c51-aef4-2e05b35c12d0",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform GetAccountAuthorizationDetails."
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:06:24Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetAccountSummary",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "2017420d-b4eb-5ab1-94ff-89158374449b",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform GetAccountSummary."
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:06:38Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListAttachedUserPolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {
+        "userName": "alice.martin"
+      },
+      "responseElements": {},
+      "eventID": "ce4a0574-3849-5096-86ac-3359f18499aa",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:06:52Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUserPolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {
+        "userName": "alice.martin"
+      },
+      "responseElements": {},
+      "eventID": "c96a3217-14a6-5e3a-b597-92d6a5a63dd1",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:07:06Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListAccessKeys",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "12fa9d66-da2a-5da1-b791-3bf54ac40231",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:07:20Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GenerateCredentialReport",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "b93a3332-19da-5ba0-a32b-5da3a258e551",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform GenerateCredentialReport."
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:07:34Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {
+        "userName": "alice.martin"
+      },
+      "responseElements": {},
+      "eventID": "ae6540e4-65ac-509f-948d-a11c1b183af3",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:07:48Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListAttachedRolePolicies",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "e989e2b5-ee59-583d-839b-6824af11535b",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:08:02Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "478d259c-5cb8-5325-a500-32cdef20edad",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:08:16Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListAccessKeys",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "7a522aab-566f-5981-af66-d64e03f1480d",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform ListAccessKeys."
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:08:30Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "GetRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {},
+      "responseElements": {},
+      "eventID": "1df31511-e170-5353-89ba-22e7c3a18368",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:22:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {
+        "userName": "backup-sync-C2"
+      },
+      "responseElements": {},
+      "eventID": "60aa4898-087c-54cd-ba3e-cc607e625e73",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:22:30Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateAccessKey",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {
+        "userName": "alice.martin"
+      },
+      "responseElements": {
+        "accessKey": {
+          "accessKeyId": "AKIAATTACKERPERSIST",
+          "userName": "alice.martin"
+        }
+      },
+      "eventID": "2b8e959b-3b18-5727-9634-a52745b44ac2",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:23:05Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateAccessKey",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {
+        "userName": "backup-sync-C2"
+      },
+      "responseElements": {
+        "accessKey": {
+          "accessKeyId": "AKIAATTACKERPERSIST",
+          "userName": "backup-sync-C2"
+        }
+      },
+      "eventID": "30edd83b-2699-58df-b2a0-dea27e867423",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.09",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDACLAIREBENALI",
+        "arn": "arn:aws:iam::123456789012:user/claire.benali",
+        "accountId": "123456789012",
+        "userName": "claire.benali",
+        "sessionContext": {
+          "attributes": {
+            "mfaAuthenticated": "false",
+            "creationDate": "2026-10-01T08:00:00Z"
+          }
+        }
+      },
+      "eventTime": "2026-11-20T02:23:45Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateLoginProfile",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "91.214.124.17",
+      "userAgent": "Boto3/1.34.0 Pacu/1.5.2",
+      "requestParameters": {
+        "userName": "backup-sync-C2"
+      },
+      "responseElements": {},
+      "eventID": "b9fc3dff-d132-523e-b972-68325293f68c",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    }
+  ]
+}
